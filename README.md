@@ -9,7 +9,7 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 
 close;
@@ -103,7 +103,7 @@ xlabel('Normalized Digital Frequency (w / \pi)');
 ylabel('Magnitude');
 
 title('Butterworth IIR LPF (Bilinear Transformation - Linear Gain)');
-
+```
 # CALCULATION:
 <img width="960" height="1280" alt="WhatsApp Image 2026-12-09 at 9 49 55 AM" src="https://github.com/user-attachments/assets/bbc540d6-76ff-4b43-b082-1e79aa91e594" />
 <img width="960" height="1280" alt="WhatsApp Image 2026-12-09 at 9 49 55 AM (1)" src="https://github.com/user-attachments/assets/ab97aed5-83a1-47d2-abc9-fdd73bb5e920" />
